@@ -1,0 +1,3 @@
+crosscheck Beta-representation err=6.68e-52
+crosscheck Pauli-commutant obstruction verified
+CROSSCHECK PASS

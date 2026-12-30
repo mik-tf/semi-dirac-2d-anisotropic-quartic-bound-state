@@ -1,0 +1,51 @@
+[1] 50-Digit Analytic Momentum & Beta Integral Checks (mpmath dps=50)
+  y-integral at a=0.3: err=2.67e-51
+  y-integral at a=1.7: err=0.0
+  Beta integral at s=0.25: err=2.0e-51
+  Beta integral at s=3.5: err=1.0e-51
+
+[2] Exact High-Precision Constants (mpmath dps=50, D=1, U=sech^2(x)sech^2(y))
+  M      = 4.0
+  c_*    = 0.2950851497540241
+  A      = 1.985088356982115
+  A^4    = 15.5281375175329
+  b      = -2.961385337248998 (grid diff = 2.82e-16, < 0)
+  4*b*A^4= -183.9391950368319
+
+[2b] Cross-Check General Singularity-Free Routine Against Benchmark
+  General routine on sech^2*sech^2: b=-2.9613851259 vs exact b=-2.9613853372 (err=2.11e-07)
+
+[3] Birman-Schwinger Convergence & Samples (D=1, U=sech^2(x)sech^2(y))
+  eps= 1e-02 | v1=0.2642466 | 1/v1 - A*eps^(-1/4)=  -2.49306 | 2-term ratio=-0.06201 | v2_even=1.93195 | v1_odd=2.07211
+  eps= 1e-03 | v1=0.1180385 | 1/v1 - A*eps^(-1/4)=  -2.69116 | 2-term ratio=-0.83301 | v2_even=1.80773 | v1_odd=1.69638
+  eps= 1e-04 | v1=0.0586559 | 1/v1 - A*eps^(-1/4)=  -2.80230 | 2-term ratio=1.78265 | v2_even=1.77779 | v1_odd=1.52197
+  eps= 1e-05 | v1=0.0308352 | 1/v1 - A*eps^(-1/4)=  -2.86995 | 2-term ratio=1.12227 | v2_even=1.76918 | v1_odd=1.43471
+
+[3b] Direct Expectation <e, K(E) e> - A*eps^(-1/4) (eps=1e-2..1e-8)
+  eps= 1e-02 | <e, K(E) e> - A*eps^(-1/4) =   -2.607446 (exact b=-2.961385)
+  eps= 1e-03 | <e, K(E) e> - A*eps^(-1/4) =   -2.769510 (exact b=-2.961385)
+  eps= 1e-04 | <e, K(E) e> - A*eps^(-1/4) =   -2.855060 (exact b=-2.961385)
+  eps= 1e-05 | <e, K(E) e> - A*eps^(-1/4) =   -2.901903 (exact b=-2.961385)
+  eps= 1e-06 | <e, K(E) e> - A*eps^(-1/4) =   -2.927994 (exact b=-2.961385)
+  eps= 1e-08 | <e, K(E) e> - A*eps^(-1/4) =   -2.950834 (exact b=-2.961385)
+
+[4] Discretized Lower-Half Gap Illustration (E <= 0)
+  E= 0.00 | lambda_max(K_even)=0.357595 | lambda_max(K_odd)=0.175595
+  E=-0.50 | lambda_max(K_even)=0.260740 | lambda_max(K_odd)=0.148851
+  E=-0.95 | lambda_max(K_even)=0.201572 | lambda_max(K_odd)=0.130439
+
+[5] Illustrative Nonsymmetric Non-Separable Potential Check
+  U_asym: M=4.17331735, A=2.07110092, b=-3.05314028 (b < 0)
+  eps= 1e-02 | v1=0.2499773 | 1/v1 - A*eps^(-1/4)= -2.54903 (b=-3.05314) | v2=1.61766
+  eps= 1e-03 | v1=0.1128342 | 1/v1 - A*eps^(-1/4)= -2.78410 (b=-3.05314) | v2=1.54776
+  eps= 1e-04 | v1=0.0558178 | 1/v1 - A*eps^(-1/4)= -2.79559 (b=-3.05314) | v2=1.48543
+
+[6] Illustrative Check: Compactly Supported Non-Smooth Indicator Box
+  U_box: A=1.98508836 | eps=1e-3: 1/v1 - A*eps^-1/4=-2.11153, v2=1.5279
+  U_box: A=1.98508836 | eps=1e-4: 1/v1 - A*eps^-1/4=-2.06651, v2=1.5144
+
+[7] D-Scaling Illustration (A propto D^(3/4), b propto D)
+  D=0.5: A(D)=1.180341, b(D)=-1.480693, BS 1/v1 - A*eps^-1/4=-1.39729
+  D=2.0: A(D)=3.338507, b(D)=-5.922771, BS 1/v1 - A*eps^-1/4=-5.57475
+
+ALL PASS

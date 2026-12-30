@@ -1,0 +1,58 @@
+⚠ [18250/18258] Replayed SemiDirac.RankOnePerturbation
+warning: SemiDirac/RankOnePerturbation.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18258] Ran SemiDirac.RankOnePerturbation:irArts
+warning: SemiDirac/RankOnePerturbation.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18258] Replayed SemiDirac.QuarticAsymptotics
+warning: SemiDirac/QuarticAsymptotics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18258] Ran SemiDirac.QuarticAsymptotics:irArts
+warning: SemiDirac/QuarticAsymptotics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18258] Replayed SemiDirac.ParityObstruction
+warning: SemiDirac/ParityObstruction.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18258] Ran SemiDirac.ParityObstruction:irArts
+warning: SemiDirac/ParityObstruction.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18258 jobs).
+'SemiDirac.rank_one_subspace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemiDirac.rank_one_perturbation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemiDirac.quartic_two_term_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemiDirac.no_y_parity_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker SemiDirac.RankOnePerturbation EXIT=0
+leanchecker SemiDirac.QuarticAsymptotics EXIT=0
+leanchecker SemiDirac.ParityObstruction EXIT=0
+{
+  "ok": true,
+  "challenge": "Challenge.lean",
+  "sha256": "f0bd9db6455264eb3b50c3a8aab778219326f20404fff11b5628b8f42ba7302f",
+  "lines": 61,
+  "theorems": [
+    "SemiDirac.rank_one_subspace_bound",
+    "SemiDirac.rank_one_perturbation_bound",
+    "SemiDirac.quartic_two_term_inversion",
+    "SemiDirac.no_y_parity_unitary"
+  ],
+  "modules": [
+    "SemiDirac"
+  ],
+  "axioms": {
+    "SemiDirac.rank_one_subspace_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SemiDirac.rank_one_perturbation_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SemiDirac.quartic_two_term_inversion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SemiDirac.no_y_parity_unitary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,27 @@
+Adversarial Boundary-Hypothesis Scan (MT-425)
+Paper: semi-dirac-2d-anisotropic-quartic-bound-state
+Date: 2026-12-30
+
+Scanned Theorems 1.1, 1.2, 1.3 and Lemmas 2.1, 2.2, 3.1, 3.2 for boundary-hypothesis edge cases:
+
+1. Mass parameter D > 0:
+   - Essential spectrum gap is (-D, D); at D = 0 the gap closes (outside scope).
+   - Illustrated D-scaling A propto D^(3/4) and b propto D numerically at D in {0.5, 1.0, 2.0}.
+
+2. Potential regularity and decay (U in L^inf(R^2), U >= 0, U != 0, int (1 + |x|^4) U dx < inf):
+   - No spatial symmetry (evenness in x or y, radial symmetry, or separability) is assumed in Theorems 1.1-1.2.
+   - Numerically illustrated non-symmetric, non-separable potential U_asym (illustrative discrete residual at finite epsilon, b < 0).
+   - Numerically illustrated compactly supported non-smooth indicator U_box = 1_{[-1,1]^2} at finite epsilon (single weak-coupling branch behavior).
+   - Analytically checked in Lemma 3.2 that finite fourth moment int (1+|x|^4) U dx < inf suffices for dyadic shell convergence O(r z_x^2 + r^3 z_y^2) and Hilbert-Schmidt convergence of B_11(E) in L^2(R^2 x R^2) via dominated convergence (momentum inversion removes the linear term in k.z).
+   - Positive mass M = int U > 0 ensures {U > 0} has positive two-dimensional Lebesgue measure, ruling out concentration on countably many parallel lines and guaranteeing |Uhat(k)| < M for every k != 0, hence strict negativity b < 0.
+
+3. Lower half of the gap (-D, 0]:
+   - K(E) <= K(0) holds as quadratic forms on L^2 for all E in (-D, 0] via K'(E) = W(H_0 - E)^(-2)W >= 0 (strict on (ker W)^perp), yielding the uniform upper spectral bound lambda_max(K(E)) <= ||K(0)|| < inf (ruling out gap eigenvalues in (-D, 0] for 0 < v < ||K(0)||^(-1)). Note that the operator norm ||K(E)|| itself is NOT uniformly bounded near -D, because <f, K(E)f> -> -inf as E -> -D^+ for f = (0, W/sqrt(M))^T; only the positive spectrum / quadratic form upper bound lambda_max(K(E)) <= ||K(0)|| is bounded above on (-D, 0].
+   - Discretized matrix checks at E in {-0.95, -0.50, 0.00} serve as finite-dimensional illustrations.
+
+4. x-Parity vs y-Parity (Theorem 1.3):
+   - When U(-x, y) = U(x, y) a.e., x-reflection commutes with H(v); testing the x-odd sector with psi(x, y) = sgn(x) W(x, y) (requiring no interior of supp U) yields m(E) = lambda_max(B(E)|_odd) > 0 and strictly increasing on (-D, D) with limit m* = lambda_max(B_*|_odd) > 0.
+   - Hence no x-odd eigenvalue exists for 0 < v <= v_c^odd := 1/m* (including equality), while for v > v_c^odd sufficiently close to v_c^odd (specifically v_c^odd < v < 1/lambda_max(B(0)|_odd)), an x-odd eigenvalue E_odd(v) in (0, D) exists and satisfies E_odd(v) -> D^- as v -> (v_c^odd)^+.
+   - No constant 2x2 unitary matrix V satisfies V sigma_x V^* = sigma_x, V sigma_z V^* = sigma_z, V sigma_y V^* = -sigma_y (formalized in Lean 4: SemiDirac.no_y_parity_unitary).
+
+Status: PASS

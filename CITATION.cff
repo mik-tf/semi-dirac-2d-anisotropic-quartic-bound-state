@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Single weak-coupling bound state and exact two-term quartic asymptotics at a two-dimensional anisotropic massive semi-Dirac edge"
+type: software
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/semi-dirac-2d-anisotropic-quartic-bound-state"
+license: MIT
+keywords:
+  - semi-Dirac Hamiltonian
+  - anisotropic dispersion
+  - weak coupling
+  - Birman-Schwinger operator
+  - quartic asymptotics
+  - bound states
+  - Lean 4
+preferred-citation:
+  type: article
+  title: "Single weak-coupling bound state and exact two-term quartic asymptotics at a two-dimensional anisotropic massive semi-Dirac edge"
+  authors:
+    - family-names: Perreault
+      given-names: Michaël
+      orcid: "https://orcid.org/0009-0003-0017-7658"
+      affiliation: Independent researcher
+  year: 2026
+  month: 12
+  license: CC-BY-4.0

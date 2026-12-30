@@ -1,0 +1,32 @@
+{
+  "title": "Single weak-coupling bound state and exact two-term quartic asymptotics at a two-dimensional anisotropic massive semi-Dirac edge",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/semi-dirac-2d-anisotropic-quartic-bound-state",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We prove an unconditional single weak-coupling bound-state count and exact two-term quartic binding asymptotics for the two-dimensional anisotropic massive semi-Dirac Hamiltonian H(v) = (-d_x^2) sigma_x - i d_y sigma_y + D sigma_z - v U(x, y) I with D &gt; 0 and bounded nonnegative nonzero potential U of finite fourth moment, without any spatial symmetry assumption. For all sufficiently small v &gt; 0, the lower half of the spectral gap (-D, 0] is empty and exactly one simple eigenvalue E(v) lies in (0, D), satisfying 1/v = A epsilon(v)^(-1/4) + b + o(1) and epsilon(v) = D - E(v) = A^4 v^4 (1 + 4 b v + o(v)) with closed-form leading coefficient A = M (2D)^(3/4) Gamma(1/4)^2 / (8 pi^(3/2)) and finite strictly negative correction b &lt; 0. When U is even in x, the x-odd sector exhibits a positive critical coupling threshold v_c^odd &gt; 0, whereas no constant unitary operator implements y-parity while preserving sigma_x and sigma_z and reversing sigma_y. Core finite-rank Schur-complement bounds, quartic two-term inversion, and the y-parity algebraic obstruction are formalized in Lean 4 without sorry or custom axioms, alongside pure-Python Birman-Schwinger and 50-digit quadrature verification.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "semi-Dirac Hamiltonian",
+    "anisotropic dispersion",
+    "weak coupling",
+    "Birman-Schwinger operator",
+    "quartic asymptotics",
+    "bound states",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

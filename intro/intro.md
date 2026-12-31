@@ -2,7 +2,7 @@
 title: "One Weak-Coupling Bound State at a Massive Semi-Dirac Edge: Quartic Asymptotics in Two Dimensions"
 author: "Michaël Perreault"
 description: "A plain-English companion to the proof of a single weak-coupling bound state, exact two-term quartic binding energy, and parity-sector dichotomy for two-dimensional anisotropic massive semi-Dirac Hamiltonians."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** semi-Dirac Hamiltonian, anisotropic dispersion, weak coupling, bound state, quartic asymptotics, Birman-Schwinger operator.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25840095](https://doi.org/10.5281/zenodo.25840095). Preprint. CC BY 4.0.*
 
 # A hybrid relativistic and parabolic band edge {#sec.intro}
 

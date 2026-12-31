@@ -2,7 +2,7 @@
 title: "Single weak-coupling bound state and exact two-term quartic asymptotics at a two-dimensional anisotropic massive semi-Dirac edge"
 author: "Michaël Perreault"
 description: "A proof of an unconditional single weak-coupling bound state and exact two-term quartic binding asymptotics for two-dimensional anisotropic massive semi-Dirac Hamiltonians without spatial symmetry, plus the parity threshold dichotomy and Lean 4 formalization."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 81Q10, 35P15, 47A55.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25840095](https://doi.org/10.5281/zenodo.25840095). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -292,7 +292,7 @@ Unlike prior semi-Dirac models where a gap parameter sits inside $\sigma_x$ and 
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/semi-dirac-2d-anisotropic-quartic-bound-state (the archived DOI is added in version 1.0.1): the pure-Python verification suite (`code/verify_semi_dirac.py`, `code/run_all.py`), the Lean 4 formalization (`lean/SemiDirac.lean`, `lean/SemiDirac/RankOnePerturbation.lean`, `lean/SemiDirac/QuarticAsymptotics.lean`, `lean/SemiDirac/ParityObstruction.lean`, `lean/AxiomsCheck.lean`, and `lean/Challenge.lean`), the figure generation scripts (`figures/make_figures.py` and `intro/figures/make_intro_figure.py`), and the recorded verification logs (`results/verify_semi_dirac.txt`, `results/boundary_scan.txt`, `results/lean_verify.txt`, and `results/SHA256SUMS`). To reproduce the numerical checks in Python with `numpy` and `mpmath`, run:
+The code and data are archived at https://github.com/mik-tf/semi-dirac-2d-anisotropic-quartic-bound-state (DOI: 10.5281/zenodo.25840095): the pure-Python verification suite (`code/verify_semi_dirac.py`, `code/run_all.py`), the Lean 4 formalization (`lean/SemiDirac.lean`, `lean/SemiDirac/RankOnePerturbation.lean`, `lean/SemiDirac/QuarticAsymptotics.lean`, `lean/SemiDirac/ParityObstruction.lean`, `lean/AxiomsCheck.lean`, and `lean/Challenge.lean`), the figure generation scripts (`figures/make_figures.py` and `intro/figures/make_intro_figure.py`), and the recorded verification logs (`results/verify_semi_dirac.txt`, `results/boundary_scan.txt`, `results/lean_verify.txt`, and `results/SHA256SUMS`). To reproduce the numerical checks in Python with `numpy` and `mpmath`, run:
 
 ```bash
 OMP_NUM_THREADS=1 nice -n 19 python3 code/run_all.py
